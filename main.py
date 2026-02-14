@@ -12,3 +12,13 @@ def hello(name: str = "World"):
 @app.post("/echo")
 def echo(body: Any = Body(...)):
     return body
+
+
+@app.get("/add")
+def add(a: float, b: float):
+    return {"result": a + b}
+
+
+@app.get("/multiply")
+def multiply(a: float, b: float):
+    return {"result": a * b}
